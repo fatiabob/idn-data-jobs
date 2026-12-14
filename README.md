@@ -18,7 +18,7 @@ Every day a GitHub Actions workflow:
 ## Jobs
 
 <!-- JOBS:START -->
-_Last refreshed: 2026-12-13 14:03 UTC_
+_Last refreshed: 2026-12-14 15:10 UTC_
 
 _No matching Indonesia jobs found in the last run — check back tomorrow, or see the workflow logs._
 
